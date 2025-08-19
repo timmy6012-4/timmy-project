@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>project Home</title>
+  <link rel="stylesheet" href="./bootstrap.css">
+  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous"> -->
+
+  <style>
+    body {
+      overflow-x: hidden;
+    }
+
+    .background {
+      background-image: linear-gradient(rgba(10, 10, 10, 0.4), rgba(10, 10, 10, 0.4)), url("./ourback\ \(1\).jpg");
+      background-size: cover;
+      height: 100vh;
+      position: relative;
+      background-position: center;
+      background-repeat: no-repeat;
+      overflow: hidden;
+    }
+
+    .navbar li a.active::before {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 10%;
+      width: 60px;
+      height: 3px;
+      background-color: skyblue;
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.3s ease;
+    }
+
+    .navbar li a:hover::before {
+      transform: scaleX(1);
+    }
+
+    .card {
+      background-color: rgb(190, 216, 226);
+      transition: box-shadow 0.4s ease;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+    }
+
+    .card:hover {
+      /* transform:translateY(-10px); */
+      box-shadow: 0 0 20px 5px rgba(0, 10, 10, 0.3);
+    }
+    
+
+      
+     .text-center {
+      margin-left: 100px;
+    }
+
+    .crd {
+      /* display: flex; */
+      /* gap: 60px; */
+      /* margin-left: 100px;
+      margin-right: 100px; */
+      padding: 60px 10px;
+      width: 160px;
+    }
+
+    .crd img {
+      border-radius: 10px;
+    }
+
+
+
+    .useri {
+      position: relative;
+      background-color: rgb(167, 255, 255);
+
+    }
+
+    .imgg {
+      position: absolute;
+      top: 0px;
+      left: 0px;
+      border-radius: 100%;
+    }
+
+    .backgroundd {
+      background-image: linear-gradient(rgba(10, 10, 10, 0.4), rgba(10, 10, 10, 0.4)), url("./ourback\ \(1\).jpg");
+      background-size: cover;
+      height: 400px;
+      position: relative;
+      background-position: center;
+      background-repeat: no-repeat;
+      overflow: hidden;
+      padding: 50px 50px;
+      margin-right: 70px;
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="background ">
+    <nav class="navbar navbar-expand-lg -tertiary p-3">
+      <div class="container-fluid">
+        <img src="./logo (2).png" alt="">
+        <!-- <a class="navbar-brand" href="#">Navbar w/ text</a> -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+          aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div>
+          <div>
+            <div class="collapse navbar-collapse" id="navbarText">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0 ps-5 ms-5">
+                <li class="nav-item ps-3 ">
+                  <a class="nav-link active  " href="./index.html"
+                    style="color: white;font-size: 20px;position: relative;">Home</a>
+                </li>
+                <li class="nav-item ps-3">
+                  <a class="nav-link active  " href="./about.html"
+                    style="color: white;font-size: 20px;position: relative;">About</a>
+                </li>
+                <li class="nav-item ps-3">
+                  <a class="nav-link active  " href="./course.html"
+                    style="color: white;font-size: 20px;position: relative;">Course</a>
+                </li>
+                <li class="nav-item ps-3">
+                  <a class="nav-link active  " href="./blog.html"
+                    style="color: white;font-size: 20px;position: relative;">Blog</a>
+                </li>
+                <li class="nav-item ps-3 ">
+                  <a class="nav-link active " href="./contact.html"
+                    style="color: white;font-size: 20px;position: relative;">Contact</a>
+                  <a href=""></a>
+                </li>
+
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="container p-5">
+      <div class=" text-center p-3 " id="sk">
+        <h2 style="color: white;padding-right: 20px;">ELISAAC Model School
+        </h2>
+        <p style="color: white;padding-right: 20px;">A School Where GOD Dwells and Where GOD Himself Teaches
+          Oh Taste And See That The LORD Is Good Psalm 34 vs 8.</p>
+        <div class="pe-3">
+          <button
+            style="padding: 15px 25px;opacity: 75;z-index: 2;background-color: rgba(102, 99, 122, 0.4);color: white;border: 1px solid white;"
+            class="bnt bnt-out-light d-non">visit us to know more</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <section>
+
+    <div class="container  ">
+      <div class=" text-center py-5 px-5 mx-5">
+
+        <h1>Courses We Offer</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio similique asperiores eius harum illo vitae.
+
+        </p>
+      </div>
+       <div class="container py-5 mt-5  ms- ps-">
+            <div class="row justify-content-center align-items-center  ">
+                <div class="card   mx-lg-2 border border-info-rounded-3 col-sm-12 col-md-4 col-lg-3 mb-3">
+                    <h3>DayCare-Nursery</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellat cumque veritatis sunt velit,
+                        maxime
+                        aliquam sequi tempore dolor, optio, facilis natus qui
+                        itaque quasi! </p>
+                </div>
+                <div class="card   mx-lg-2 border border-info-rounded-3 col-sm-12 col-md-4 col-lg-3 mb-3 ">
+                    <h3>Primary</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellat cumque veritatis sunt velit,
+                        maxime
+                        aliquam sequi tempore natus qui
+                        itaque quasi! </p>
+                </div>
+                <div class="card   mx-lg-2 border border-info-rounded-3 col-sm-12 col-md-4 col-lg-3 mb-3">
+                    <h3>Secondary</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellat cumque veritatis sunt velit,
+                        maxime
+                        aliquam sequi tempore dolor, natus qui
+                        itaque quasi! </p>
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+  <section>
+    <div class=" my-3 ">
+      <!-- <div class="text-center">
+        <h1>Our Global Campus</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur placeat harum quaerat non.</p>
+      </div> -->
+      <div class="container-fluid my-5 ">
+        <div class="text-center">
+          <h1 style="padding-right: 60px;">Our Global Campus</h1>
+          <p style="padding-right: 60px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur placeat
+            harum quaerat non.</p>
+        </div>
+        <dv class="row justify-content-center align-items-center " style="column-gap: 25px;row-gap: 40px;">
+                
+          <div class=" col-sm-12 col-md-4 col-lg-3 mb-3 ">
+            <img src="./london (1).png" class="img1 img-fluid rounded" width="">
+          </div>
+          <div class=" col-sm-12 col-md-4 col-lg-3 mb-3  ">
+            <img src="./newyork (1).png" class="img2 img-fluid rounded" width="">
+          </div>
+          <div class=" col-sm-12 col-md-4 col-lg-3 mb-3 ">
+            <img src="./washington.png" class="img3 img-fluid rounded " width="">
+          </div>
+        </dv>
+      </div>
+    </div>
+    </div>
+  </section>
+  <section>
+    <div>
+
+      <div class="container-lg">
+        <div class="text-center">
+          <!-- <img src="./facility 1.jpg" class="img-fliud"  alt=""> -->
+          <h1 style="padding-right: 60px;">Our Facilities</h1>
+          <p class="lead text-muted" style="padding-right: 60px;">Lorem ipsum dolor sit amet consectetur adipisicingus
+            Hic?</p>
+          <div class="row my-5 align-item-center justify-content-space-between ">
+            <div class="col-9 col-4 col-xl-4">
+              <div class="cards ">
+                <div class="cards-body tex py-3 ">
+                  <img src="./facility 1.jpg" class="img-fliud " width="270"
+                    style="padding-right: 60px;margin-left: 10px;">
+                  <div class="cards-title  pe-3">
+                    <h4>World Class Library</h4>
+                  </div>
+                  <p class="lead cards-subtitle">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam ad
+                    sequi aperiam?</p>
+
+                </div>
+              </div>
+            </div>
+            <div class="col-9 col-4 col-xl-4">
+              <div class="cards">
+                <div class="cards-body  py-4">
+                  <img src="./facility 1.jpg" class="img-fliud " width="270"
+                    style="padding-right: 60px; margin-left: 10px;">
+                  <div class="cards-title  pe-3">
+                    <h4>World Class Library</h4>
+                  </div>
+                  <p class="lead cards-subtitle">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam ad
+                    sequi aperiam?</p>
+
+                </div>
+              </div>
+            </div>
+            <div class="col-9 col-4 col-xl-4">
+              <div class="cards">
+                <div class="cards-body py-4">
+                  <img src="./facility 1.jpg" class="img-fliud " width="270"
+                    style="padding-right: 60px;margin-left: 10px;">
+                  <div class="cards-title  pe-3">
+                    <h4>World Class Library</h4>
+                  </div>
+                  <p class="lead cards-subtitle">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam ad
+                    sequi aperiam?</p>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <div class="text-center">
+        <h1 style="padding-right: 60px;">What Our Students Says</h1>
+        <p class="lead" style="padding-right: 60px;">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+          Quibusdam, optio.</p>
+      </div>
+      <div class="row  align-item-center justify-content-center m-3 px-3 g-5 ">
+        <div class="col-sm-12 col-md-4 col-lg-4 mb-3   g-5 " style="position: relative;background-color: skyblue;padding: 10px;">
+          <img src="./user1 (1).jpg" width="50" style="position: absolute;top: 0px;left: -1px;border-radius: 100%;">
+          <p class="pt-3 px-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus maiores qui facere
+            eligendi reiciendis omnis, deleniti quas ullam ipsum?</p>
+          <img src="./star.PNG" alt=""><br>
+          <span class="px-5" style="font-weight: bold;">Christine Berley</span>
+        </div>
+        <div class="col-sm-12 col-md-4 col-lg-4 mb-3     g-5" style="position: relative;background-color: skyblue;gap: 10px;padding: 10px;">
+          <img src="./user2 (1).jpg" width="50" style="position: absolute;top: 0px;left: -1px;border-radius: 100%;">
+          <p class="pt-3 px-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus maiores qui facere
+            eligendi reiciendis omnis, deleniti quas ullam ipsum?</p>
+          <img src="./star.PNG" alt=""><br>
+          <span class="px-5" style="font-weight: bold;">David Byer</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section>
+    <div class="containetr">
+      <div class="backgroundd text-center text-light align-item-center justfy-content-center"
+        style="border-radius: 30px;padding-top: 180px;">
+        <h3 class="pb-3">Enroll For Our Various Online Courses
+          Anywhere From The World</h3>
+        <button class="btn btn-outline-light">CONTACT US</button>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="container py-5 mt-5">
+      <div class="text-center align-item-center justify-content-center">
+        <h1 style="padding-right: 60px;">About Us</h1>
+        <p class="pt-3" style="padding-right: 60px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea rem
+          eaque libero accusantium beatae
+          quis vel nihil sint commodi error?</p>
+        <img src="./mad.PNG" alt="" style="padding-right: 60px;">
+        <p class="lead pt-3" style="padding-right: 60px;">made with by timmy</p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="./bootstrap.css">
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous"> -->
+    <style>
+       
+           .body{
+            overflow-x: hidden;
+           }
+        .background {
+            background-image: linear-gradient(rgba(10, 10, 10, 0.4), rgba(10, 10, 10, 0.4)), url("./background\ \(1\).jpg");
+            background-size: cover;
+            height: 330px;
+            position: relative;
+            background-position: center;
+            background-repeat: no-repeat;
+            overflow: hidden;
+        }
+
+        .navbar li a.active::before {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 10%;
+            width: 60px;
+            height: 3px;
+            background-color: skyblue;
+            transform: scaleX(0);
+            transform-origin: center;
+            transition: transform 0.3s ease;
+        }
+
+        .navbar li a:hover::before {
+            transform: scaleX(1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="background ">
+        <nav class="navbar navbar-expand-lg -tertiary p-3">
+            <div class="container-fluid">
+                <img src="./logo (2).png" alt="">
+                <!-- <a class="navbar-brand" href="#">Navbar w/ text</a> -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+                    aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div>
+                    <div>
+                        <div class="collapse navbar-collapse" id="navbarText">
+                            <ul class="navbar-nav me-auto mb-2 mb-lg-0 ps-5 ms-5">
+                                <li class="nav-item ps-3 ">
+                                    <a class="nav-link active  " href="./index.html"
+                                        style="color: white;font-size: 20px;position: relative;">Home</a>
+                                </li>
+                                <li class="nav-item ps-3">
+                                    <a class="nav-link active  " href="./about.html"
+                                        style="color: white;font-size: 20px;position: relative;">About</a>
+                                </li>
+                                <li class="nav-item ps-3">
+                                    <a class="nav-link active  " href="./course.html"
+                                        style="color: white;font-size: 20px;position: relative;">Course</a>
+                                </li>
+                                <li class="nav-item ps-3">
+                                    <a class="nav-link active  " href="./blog.html"
+                                        style="color: white;font-size: 20px;position: relative;">Blog</a>
+                                </li>
+                                <li class="nav-item ps-3 ">
+                                    <a class="nav-link active " href="./contact.html"
+                                        style="color: white;font-size: 20px;position: relative;">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+         <div class="container">
+                <div class="text-center pt-3 text-light">
+                    <h1>ABOUT US</h1>
+                </div>
+            </div>
+    </div>
+              
+<section>
+    <div class="container">
+      <div class="row py-5 my-5">
+        <div class="col ">
+            <h2>We are the world's largest university</h2>
+            <p class="lead">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat ratione itaque nihil. Aut maiores quae ipsum quidem sit quia corporis esse facere id voluptas? Harum vel praesentium cumque consequatur nihil!</p>
+            <button class="btn btn-outline-primary">EXPLORE NOW</button>
+        </div>
+        <div class="col">
+            <img src="./about.jpg" width="500">
+        </div>
+      </div>
+    </div>
+</section>
+<section>
+<footer>
+        <div class="container">
+        <div class="text-center">
+            <h2>About Us</h2>
+            <p class="pt-3">Lorem ipsum dolor, sit amet consectetur adipisicing elier Blanditiis officiis fugiat suscipit praesentium
+                   recusandae culpa omnis, expedita aut sapiente doloremque</p>
+            <img src="./mad.PNG" alt="">
+            <p class="lead pt-3">
+                Made with  by Timmy
+            </p>
+        </div>
+    </div>
+</footer>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
